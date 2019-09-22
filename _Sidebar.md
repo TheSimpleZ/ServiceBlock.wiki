@@ -1,4 +1,8 @@
 - [Home](./Home)
 - [Installation](./Installation)
+- [Deployment](./Deployment)
 - [Guides](./Guides/Index)
+  - [Resources](./Guides/Resources)
+  - [Resource event listeners](./Guides/ResourceEventListeners)
   - [Authentication](./Guides/Authentication)
+  - [Health checks](./Guides/HealthChecks)
