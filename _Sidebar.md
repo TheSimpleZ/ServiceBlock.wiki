@@ -6,3 +6,4 @@
   - [Resource event listeners](./ResourceEventListeners)
   - [Authentication](./Authentication)
   - [Health checks](./HealthChecks)
+  - [Storage](./Storage)
