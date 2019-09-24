@@ -1,17 +1,7 @@
 # Resources
 
-Here's an example of an Invoice resource:
-
-```CSharp
-public class Invoice : AbstractResource
-{
-    public string InvoiceNumber { get; set; }
-}
-```
-
-This class is not fully functional though, since it does not have any type of storage attached to it.
-
-To add storage to a resource, you should use the `StorageAttribute`. To add a simple Memory storage to our Invoice resource you simply add the attribute like this:
+Resources are a core part of every ServiceBlock. They are represented by a class inheriting from the `AbstractResource` class.
+Here's an example of an Invoice resource with Memory (storage)[./Storage]:
 
 ```CSharp
 [Storage(typeof(MemoryStorage<Invoice>))]
@@ -21,7 +11,20 @@ public class Invoice : AbstractResource
 }
 ```
 
-Now, when you run your web app, you'll see a swagger page with all the CRUD endpoints for our Invoice resource.
+Whenever a resource is defined the ServiceBlock framework will create 5 endpoints.
+
+- GET /Invoice
+- GET /Invoice/{Id}
+- POST /Invoice
+- PUT /Invoice/{Id}
+- DELETE /Invoice/{Id}
+
+Where {Id} is a guid.
+
+The GET endpoints will retrieve the resource from storage.
+The POST endpoint will create a resource.
+The PUT will replace it.
+And the DELETE will remove the resource.
 
 ## The ReadOnly attribute
 

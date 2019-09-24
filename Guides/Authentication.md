@@ -1,6 +1,6 @@
 # Authentication
 
-To add authentication to the service, simply provide the following json in you appsettings.json.
+To add authentication to the service, simply provide the following json in your appsettings.json.
 
 ```
 "ServiceBlock": {
