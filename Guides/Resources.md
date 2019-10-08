@@ -43,3 +43,7 @@ public class Invoice : AbstractResource
     public DateTime CreatedDate { get; set; } = DateTime.UtcNow();
 }
 ```
+
+# The EventEmitter attribute
+
+_TODO_
