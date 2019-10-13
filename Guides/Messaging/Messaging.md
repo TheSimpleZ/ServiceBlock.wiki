@@ -15,6 +15,9 @@ To enable Messaging simply install the NuGet package:
 dotnet add package ServiceBlock.Messaging
 ```
 
+The RabbitMQ client expects a connection string provided in the appsettings.json under the key `AMQP`.
+Alternatively set the environment variable `ASPNETCORE_ConnectionStrings__AMQP`.
+
 ## Emit events
 
 To emit events apply the `EmitEvents` attribute to the resource you would like to emit events for.
