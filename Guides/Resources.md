@@ -1,7 +1,7 @@
 # Resources
 
 Resources are a core part of every ServiceBlock. They are represented by a class inheriting from the `AbstractResource` class.
-Here's an example of an Invoice resource with Memory (storage)[./Storage]:
+Here's an example of an Invoice resource with Memory [storage](./Storage):
 
 ```CSharp
 [Storage(typeof(MemoryStorage<Invoice>))]
