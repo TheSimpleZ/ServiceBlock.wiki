@@ -5,7 +5,7 @@ The events will be emitted by the associated `Storage<T>` class.
 
 By default, there's also a RabbitMQ EventClient registered that will publish any events emitted by the store to the configured RabbitMQ client.
 
-Any [ResourceEventListener](./ResourceEventListener.md) defined for your resource will pick up and handle these events, even if they are in other services.
+Any [ResourceEventListener](./ResourceEventListeners.md) defined for your resource will pick up and handle these events, even if they are in other services.
 
 ## Installation
 
