@@ -2,13 +2,11 @@
 
 Sometimes you might want to modify a resource before it's read/written to the storage.
 
-The `ResourceTransformer<T>` class allows you to listen for any CRUD operations performed on a resource `T`. The transformer has 4 virtual functions which you can override to act on the corresponding events.
+The `ResourceTransformer<T>` class allows you to listen for any CRU operations performed on a resource `T`. The transformer has 4 virtual functions which you can override to act on the corresponding events.
 
-- `Task<IEnumerable<T>> OnGet(IEnumerable<T> resources)`
 - `Task<T> OnGet(T resource)`
 - `Task<T> OnCreate(T resource)`
 - `Task<T> OnUpdate(T resource)`
-- `Task OnDelete(Guid Id)`
 
 All read operation events are fired **after** the resource is retrieved from storage. The return value will be returned to the caller.
 
