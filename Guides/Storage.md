@@ -1,8 +1,8 @@
 # Storage
 
-Any service providing CRUD operations is considered a storage service. In ServiceBlock all types of storage is implements the [IStorage<T>](#IStorage<T>) interface.
+Any service providing CRUD operations is considered a storage service. In ServiceBlock all types of storage is implements the [Storage<T>](#Storage<T>) abstract class.
 
-You can implement your own type of storage by implementing the [IStorage<T>](#IStorage<T>) interface.
+You can implement your own type of storage by implementing the [Storage<T>](#Storage<T>) abstract class.
 Then ServiceBlock will recognize the storage when used in conjunction with the [storage attribute](#StorageAttribute).
 
 ## StorageAttribute
@@ -10,11 +10,11 @@ Then ServiceBlock will recognize the storage when used in conjunction with the [
 Every [Resource](./Resources) must have a storage associated with it.
 To associate a storage type with a resource, use the `StorageAttribute`.
 
-The `StorageAttribute` accepts a `Type` that implements the [IStorage<T>](#IStorage<T>) interface.
+The `StorageAttribute` accepts a `Type` that implements the [Storage<T>](#Storage<T>) abstract class.
 
-## IStorage<T>
+## Storage<T>
 
-The `IStorage<T>` interface defines the necessary functions for any storage to implement.
+The `Storage<T>` abstract class defines the necessary functions for any storage to implement.
 
 ## Memory storage
 
