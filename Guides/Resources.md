@@ -4,7 +4,7 @@ Resources are a core part of every ServiceBlock. They are represented by a class
 Here's an example of an Invoice resource with Memory [storage](./Storage):
 
 ```CSharp
-[Storage(typeof(MemoryStorage<Invoice>))]
+[Storage(typeof(MemoryStorage<>))]
 public class Invoice : AbstractResource
 {
     public string InvoiceNumber { get; set; }
@@ -34,7 +34,7 @@ When you use the `ReadOnlyAttribute` you must also define a default value for wh
 Below is an example of adding created-date to our Invoice resource.
 
 ```CSharp
-[Storage(typeof(MemoryStorage<Invoice>))]
+[Storage(typeof(MemoryStorage<>))]
 public class Invoice : AbstractResource
 {
     public string InvoiceNumber { get; set; }
@@ -43,7 +43,3 @@ public class Invoice : AbstractResource
     public DateTime CreatedDate { get; set; } = DateTime.UtcNow();
 }
 ```
-
-# The EventEmitter attribute
-
-_TODO_

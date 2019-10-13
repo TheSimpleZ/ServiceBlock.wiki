@@ -19,3 +19,16 @@ dotnet add package ServiceBlock.Messaging
 
 To emit events apply the `EmitEvents` attribute to the resource you would like to emit events for.
 You can also choose specific events to emit by supplying any combinations of `ResourceEventType` enums to the constructor.
+
+**Example:**
+
+```CSharp
+[Storage(typeof(MemoryStorage<>))]
+[EmitEvents]
+public class Invoice : AbstractResource
+{
+    public string InvoiceNumber { get; set; }
+
+    public DateTime CreatedDate { get; set; } = DateTime.UtcNow();
+}
+```
