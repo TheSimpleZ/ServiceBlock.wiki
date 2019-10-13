@@ -24,7 +24,7 @@ You can also choose specific events to emit by supplying any combinations of `Re
 
 ```CSharp
 [Storage(typeof(MemoryStorage<>))]
-[EmitEvents]
+[EmitEvents ]
 public class Invoice : AbstractResource
 {
     public string InvoiceNumber { get; set; }
