@@ -33,6 +33,8 @@ To achieve this, you can use the `ReadOnlyAttribute` from `System.ComponentModel
 When you use the `ReadOnlyAttribute` you must also define a default value for when a resource is created.
 Below is an example of adding created-date to our Invoice resource.
 
+**Note:** You may also apply the ReadOnly attribute to the resource itself, which will disable all write actions.
+
 ```CSharp
 [Storage(typeof(MemoryStorage<>))]
 public class Invoice : AbstractResource
@@ -43,3 +45,25 @@ public class Invoice : AbstractResource
     public DateTime CreatedDate { get; set; } = DateTime.UtcNow();
 }
 ```
+
+## The Queryable attribute
+
+The `QueryableAttribute` enables you to make a resource searchable by a property.
+
+When the attribute is applied to a resource property, it will enable the end user to use query string parameters on your resource to search them.
+
+**Example:**
+
+```CSharp
+[Storage(typeof(MemoryStorage<>))]
+public class Invoice : AbstractResource
+{
+    [Queryable]
+    public string InvoiceNumber { get; set; }
+
+    [ReadOnly(true)]
+    public DateTime CreatedDate { get; set; } = DateTime.UtcNow();
+}
+```
+
+Will enable you to use `GET /Invoice?InvoiceNumber=asd` to search for all invoices with `asd` as the invoice number.
