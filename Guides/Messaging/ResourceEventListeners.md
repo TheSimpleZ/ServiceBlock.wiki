@@ -8,5 +8,7 @@ The `ResourceEventListener<T>` class allows you to listen for any CUD operations
 - `void OnUpdate(T resource)`
 - `void OnDelete(Guid Id)`
 
-The `ResourceEventListener<T>` class has 2 constructors. One expects a `Storage<T>` object and is meant to be used with resources defined in the same service.
-The other expects an `EventClient` and is meant to be used with resources defined in other services.
+## Namespaces
+
+There are 2 types of resource event listeners. Once exists in the Messaging package and allows you to listen to events from remote services.
+The other is in the Storage package and allows you to listen to events from local resources.
